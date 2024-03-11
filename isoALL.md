@@ -1,12 +1,28 @@
 ## Description:
 This function effectively wraps isoQC, isoTAX, and isoLIB steps into a single command for convenience. Input can be a single directory or a list of directories to process at once. If multiple directories are provided, the resultant libraries can be sequentially merged together by toggling the parameter 'merge=TRUE'. All other respective parameters from the wrapped functions can be passed through this command. . The The respective input parameters from the wrappred can be passed through this command with exception of the .creates a strain library by grouping closely related strains of interest based on sequence similarity. For adding new sequences to an already-established strain library, specify the .CSV file path of the older strain library using the 'old_lib_csv" parameter.
 
-## Basic usage:
+## Usage:
 ```
-isoALL(input = NULL, merge = FALSE)
+isoALL(input = NULL,
+       export_html = TRUE,
+       export_csv = TRUE,
+       export_fasta = TRUE,
+       export_fasta_revcomp = FALSE,
+       quick_search = FALSE,
+       db = "16S",
+       iddef = 2,
+       phylum_cutoff = 75,
+       class_cutoff = 78.5,
+       order_cutoff = 82,
+       family_cutoff = 86.5,
+       genus_cutoff = 96.5,
+       species_cutoff = 98.7,
+       include_warnings = FALSE,
+       strain_group_cutoff = 0.995,
+       merge = FALSE)
 ```
 
-## Additional arguments:
+## Arguments:
 <div align="left">
 
 Parameter | Description

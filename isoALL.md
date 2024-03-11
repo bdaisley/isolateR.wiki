@@ -6,7 +6,7 @@ This function effectively wraps isoQC, isoTAX, and isoLIB steps into a single co
 isoALL(input = NULL, merge = FALSE)
 ```
 
-## Full list of arguments:
+## Additional arguments:
 <div align="left">
 
 Parameter | Description

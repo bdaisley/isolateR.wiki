@@ -13,3 +13,4 @@
   - [isoLIB](https://github.com/bdaisley/isolateR/wiki/isoLIB)
 * [get_db](https://github.com/bdaisley/isolateR/wiki/get_db)
 * [sanger_consensus](https://github.com/bdaisley/isolateR/wiki/sanger_consensus)
+* [search_db](https://github.com/bdaisley/isolateR/wiki/search_db)

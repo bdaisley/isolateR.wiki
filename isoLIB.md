@@ -1,23 +1,12 @@
 ## Description:
 This function creates a strain library by grouping closely related strains of interest based on sequence similarity. For adding new sequences to an already-established strain library, specify the .CSV file path of the older strain library using the 'old_lib_csv" parameter.
 
-## Usage:
+## Basic usage:
 ```
-isoLIB(input = NULL,
-       old_lib_csv = NULL,
-       export_html = TRUE,
-       export_csv = TRUE,
-       include_warnings = FALSE,
-       strain_group_cutoff = 0.995,
-       phylum_cutoff = 75,
-       class_cutoff = 78.5,
-       order_cutoff = 82,
-       family_cutoff = 86.5,
-       genus_cutoff = 96.5,
-       species_cutoff = 98.7)
+isoLIB(input = NULL, old_lib_csv = FALSE)
 ```
 
-## Arguments:
+## Additional arguments:
 <div align="left">
 
 Parameter | Description

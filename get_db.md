@@ -1,4 +1,3 @@
-# get_db 
 ## Description:
 This function downloads taxonomic reference database and formats them for use.
 

@@ -3,7 +3,7 @@ This function creates a strain library by grouping closely related strains of in
 
 ## Basic usage:
 ```
-isoLIB(input = NULL, old_lib_csv = FALSE)
+isoLIB(input = NULL, old_lib_csv = FALSE, strain_group_cutoff=0.995)
 ```
 
 ## Additional arguments:

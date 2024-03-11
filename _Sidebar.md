@@ -7,5 +7,4 @@
 * Trimming parameters
 
 **Functions:**
-
 * [get_db](https://github.com/bdaisley/isolateR/wiki/get_db)

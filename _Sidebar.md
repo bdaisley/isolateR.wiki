@@ -7,8 +7,8 @@
 * Trimming parameters
 
 **Function descriptions:**
-* [isoQC](https://github.com/bdaisley/isolateR/wiki/isoQC)
-* [isoTAX](https://github.com/bdaisley/isolateR/wiki/isoTAX)
-* [isoLIB](https://github.com/bdaisley/isolateR/wiki/isoLIB)
 * [isoALL](https://github.com/bdaisley/isolateR/wiki/isoALL)
+  - [isoQC](https://github.com/bdaisley/isolateR/wiki/isoQC)
+  - [isoTAX](https://github.com/bdaisley/isolateR/wiki/isoTAX)
+  - [isoLIB](https://github.com/bdaisley/isolateR/wiki/isoLIB)
 * [get_db](https://github.com/bdaisley/isolateR/wiki/get_db)

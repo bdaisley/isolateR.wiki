@@ -3,12 +3,12 @@
 **Tutorials:**
 
 * [Characterizing single-read Sanger sequences](https://github.com/bdaisley/isolateR/wiki/qc_tax_singlereads)
-* Forming consensus sequences
-* Creating and updating strain libraries
-* Creating custom databases
-* Modifying trimming parameters
-* Making a tree from a strain library
-* Checking taxonomy for valid names
+* [Forming consensus sequences](https://github.com/bdaisley/isolateR/wiki/consensus)
+* [Creating and updating strain libraries]()
+* [Creating custom databases]()
+* [Modifying trimming parameters]()
+* [Making a tree from a strain library]()
+* [Checking taxonomy for valid names]()
 
 **Example Datasets**
 

@@ -4,11 +4,11 @@
 
 * [Characterizing single-read Sanger sequences](https://github.com/bdaisley/isolateR/wiki/qc_tax_singlereads)
 * [Forming consensus sequences](https://github.com/bdaisley/isolateR/wiki/consensus)
-* [Creating and updating strain libraries]()
-* [Creating custom databases]()
-* [Modifying trimming parameters]()
-* [Making a tree from a strain library]()
-* [Checking taxonomy for valid names]()
+* [Creating and updating strain libraries](https://github.com/bdaisley/isolateR/wiki/strainlib)
+* [Creating custom databases](https://github.com/bdaisley/isolateR/wiki/customdb)
+* [Modifying trimming parameters](https://github.com/bdaisley/isolateR/wiki/trimparam)
+* [Making a tree from a strain library](https://github.com/bdaisley/isolateR/wiki/tree)
+* [Checking taxonomy for valid names](https://github.com/bdaisley/isolateR/wiki/validtaxonomy)
 
 **Example Datasets**
 

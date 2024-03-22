@@ -2,7 +2,7 @@
 
 **Tutorials:**
 
-* Characterizing single-read Sanger sequences
+* [Characterizing single-read Sanger sequences](https://github.com/bdaisley/isolateR/wiki/qc_tax_singlereads)
 * Forming consensus sequences
 * Creating and updating strain libraries
 * Creating custom databases

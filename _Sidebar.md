@@ -1,10 +1,16 @@
 [Home](https://github.com/bdaisley/isolateR/wiki) 
 
-**Walkthroughs:**
+**Tutorials:**
 
-* Custom databases
-* Consensus reads
-* Trimming parameters
+* Characterizing single-read Sanger sequences
+* Forming consensus sequences
+* Creating and updating strain libraries
+* Creating custom databases
+* Modifying trimming parameters
+* Making a tree from a strain library
+* Checking taxonomy for valid names
+
+**Example Datasets**
 
 **Function descriptions:**
 * [isoALL](https://github.com/bdaisley/isolateR/wiki/isoALL)
@@ -14,3 +20,5 @@
 * [get_db](https://github.com/bdaisley/isolateR/wiki/get_db)
 * [sanger_consensus](https://github.com/bdaisley/isolateR/wiki/sanger_consensus)
 * [search_db](https://github.com/bdaisley/isolateR/wiki/search_db)
+* make_tree
+* valid_tax_check
